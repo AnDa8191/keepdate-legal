@@ -13,6 +13,7 @@ App Store: https://apps.apple.com/gb/app/id6824287458
 ## Deutsch
 
 - [Keepdate – Fristen-Erinnerung für Auto, Haushalt und Dokumente](https://keepdate.de/de/)
+- [Über Keepdate](https://keepdate.de/de/about/): Keepdate ist eine Fristen-App von Daniel Holderied (AnDa Development). Jeder Ratgeber nennt seine Quellen und das Prüfdatum.
 - [Fahrzeug: Fristen und Erinnerungen](https://keepdate.de/de/auto/)
 - [Wohnmobil & Wohnwagen: Fristen und Erinnerungen](https://keepdate.de/de/wohnmobil-wohnwagen/)
 - [Haushalt: Fristen und Erinnerungen](https://keepdate.de/de/haushalt/)
@@ -56,6 +57,7 @@ App Store: https://apps.apple.com/gb/app/id6824287458
 ## English
 
 - [Keepdate – deadline reminders for car, home and documents](https://keepdate.de/en/)
+- [About Keepdate](https://keepdate.de/en/about/): Keepdate is a deadline app by Daniel Holderied (AnDa Development). Every guide lists its sources and the date it was checked.
 - [Vehicle: deadlines and reminders](https://keepdate.de/en/car/)
 - [Motorhome & caravan: deadlines and reminders](https://keepdate.de/en/motorhome-caravan/)
 - [Household: deadlines and reminders](https://keepdate.de/en/home/)
@@ -83,11 +85,12 @@ App Store: https://apps.apple.com/gb/app/id6824287458
 - [How long is a French driving licence valid?](https://keepdate.de/en/documents/france-driving-licence-validity/): In France, the credit-card format driving licence is generally valid for 15 years. Renewal is an administrative procedure: you do not have to retake the category B test.
 - [When is my MOT due?](https://keepdate.de/en/car/mot-test-when-due/): In Great Britain, a car needs its first MOT by the third anniversary of its registration. After that, an MOT lasts a year, so the test is due every year.
 - [Do you have to tax your vehicle in the UK even if it is exempt?](https://keepdate.de/en/car/uk-vehicle-tax-when-to-tax/): Yes: in the UK you must tax your vehicle even if it is exempt and you pay nothing. Only a vehicle registered as off the road (SORN) does not need to be taxed.
-- [How often do you need to renew a UK driving licence?](https://keepdate.de/en/documents/uk-driving-licence-renewal/): You must renew a photocard driving licence every 10 years. Once you reach 70, you must renew every 3 years, and renewal is free.
+- [UK driving licence renewal: how often do you need to renew?](https://keepdate.de/en/documents/uk-driving-licence-renewal/): You must renew a photocard driving licence every 10 years. Once you reach 70, you must renew every 3 years, and renewal is free.
 
 ## Italiano
 
 - [Keepdate – promemoria per scadenze di auto, casa e documenti](https://keepdate.de/it/)
+- [Chi siamo](https://keepdate.de/it/about/): Keepdate è un’app per le scadenze di Daniel Holderied (AnDa Development). Ogni guida indica le sue fonti e la data di verifica.
 - [Veicolo: scadenze e promemoria](https://keepdate.de/it/auto/)
 - [Camper e roulotte: scadenze e promemoria](https://keepdate.de/it/camper-roulotte/)
 - [Casa: scadenze e promemoria](https://keepdate.de/it/casa/)
@@ -104,8 +107,8 @@ App Store: https://apps.apple.com/gb/app/id6824287458
 - [Quanto dura il vaccino antirabbico di cane o gatto per viaggiare nell’UE?](https://keepdate.de/it/altro/vaccino-antirabbico-animali-viaggi-ue/): Il vaccino antirabbico è valido per il periodo indicato dal produttore, di solito da uno a tre anni. La data esatta di scadenza è riportata nel passaporto europeo dell’animale.
 - [Quanto dura la carta d’identità elettronica (CIE)?](https://keepdate.de/it/documenti/carta-identita-elettronica-scadenza/): Per un adulto la CIE vale circa 10 anni e scade il giorno del compleanno. Per i minori vale 3 anni sotto i 3 anni di età e 5 anni dai 3 ai 18 anni.
 - [Ogni quanto va fatta la ITV di un’auto in Spagna?](https://keepdate.de/it/auto/itv-spagna-revisione-ogni-quanto/): In Spagna un’autovettura è esente dalla ITV fino a 4 anni; dopo deve farla ogni 2 anni. Oltre i 10 anni la ITV è annuale.
-- [Quanto dura un passaporto spagnolo?](https://keepdate.de/it/documenti/passaporto-spagnolo-validita/): Un passaporto spagnolo vale 10 anni se al rilascio il titolare ha almeno 30 anni e 5 anni se è più giovane. Per i minori di 5 anni la validità è limitata a 2 anni.
-- [Quanto dura la carta d’identità spagnola (DNI)?](https://keepdate.de/it/documenti/dni-spagna-carta-identita-validita/): In Spagna il DNI vale 5 anni se il titolare ha tra 5 e 30 anni e 10 anni tra i 30 e i 70. Per i minori di 5 anni vale 2 anni.
+- [Passaporto spagnolo: quanto dura?](https://keepdate.de/it/documenti/passaporto-spagnolo-validita/): Un passaporto spagnolo vale 10 anni se al rilascio il titolare ha almeno 30 anni e 5 anni se è più giovane. Per i minori di 5 anni la validità è limitata a 2 anni.
+- [DNI spagnolo: quanto dura la carta d’identità spagnola?](https://keepdate.de/it/documenti/dni-spagna-carta-identita-validita/): In Spagna il DNI vale 5 anni se il titolare ha tra 5 e 30 anni e 10 anni tra i 30 e i 70. Per i minori di 5 anni vale 2 anni.
 - [Ogni quanto va rinnovata la patente spagnola?](https://keepdate.de/it/documenti/patente-spagnola-rinnovo-ogni-quanto/): In Spagna la patente B vale 10 anni finché il titolare non compie 65 anni. Dai 65 anni vale 5 anni.
 - [Quando va fatto il contrôle technique di un’auto in Francia?](https://keepdate.de/it/auto/controle-technique-francia-revisione/): In Francia il primo contrôle technique va fatto nei 6 mesi prima del 4° anniversario della prima immatricolazione. Poi un controllo superato vale 2 anni.
 - [Quanto dura la carta d’identità francese (CNI)?](https://keepdate.de/it/documenti/carta-identita-francese-cni-validita/): In Francia la carta d’identità di un maggiorenne vale 10 anni. Una vecchia carta rilasciata a un maggiorenne e ancora valida al 1° gennaio 2014 resta valida 5 anni oltre la data stampata.
@@ -115,6 +118,7 @@ App Store: https://apps.apple.com/gb/app/id6824287458
 ## Español
 
 - [Keepdate – recordatorios de plazos para coche, hogar y documentos](https://keepdate.de/es/)
+- [Sobre Keepdate](https://keepdate.de/es/about/): Keepdate es una app de plazos de Daniel Holderied (AnDa Development). Cada guía indica sus fuentes y la fecha de comprobación.
 - [Vehículo: plazos y recordatorios](https://keepdate.de/es/coche/)
 - [Autocaravana y caravana: plazos y recordatorios](https://keepdate.de/es/autocaravana-caravana/)
 - [Hogar: plazos y recordatorios](https://keepdate.de/es/hogar/)
@@ -137,6 +141,7 @@ App Store: https://apps.apple.com/gb/app/id6824287458
 ## Français
 
 - [Keepdate – rappels d’échéances pour voiture, maison et papiers](https://keepdate.de/fr/)
+- [À propos de Keepdate](https://keepdate.de/fr/about/): Keepdate est une app d’échéances de Daniel Holderied (AnDa Development). Chaque guide indique ses sources et la date de vérification.
 - [Véhicule : échéances et rappels](https://keepdate.de/fr/voiture/)
 - [Camping-car et caravane : échéances et rappels](https://keepdate.de/fr/camping-car-caravane/)
 - [Maison : échéances et rappels](https://keepdate.de/fr/maison/)
